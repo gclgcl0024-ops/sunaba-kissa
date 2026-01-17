@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>SUNABA珈琲</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      background: #f8f6f2;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #8b6b4f;
+      color: #fff;
+      text-align: center;
+      padding: 24px 0;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    section {
+      background: #fffdf9;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 32px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      font-size: 20px;
+      border-left: 5px solid #8b6b4f;
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .about {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+    }
+
+
+    .about img {
+      max-width: 300px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .menu-item {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .menu-item img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+    }
+
+    .price {
+      font-weight: bold;
+      margin-left: auto;
+      white-space: nowrap;
+    }
+
+    .access {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    footer {
+      background: #8b6b4f;
+      color: #fff;
+      text-align: center;
+      padding: 16px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .menu {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  SUNABA珈琲
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>お知らせ</h2>
+    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" alt="店内写真">
+    <p>
+      夏季限定メニュー「アイスコーヒーフロート」が登場しました！<br>
+      2023年7月1日
+    </p>
+    <p>
+      年末年始の営業時間変更のお知らせです。詳細は店舗にてご確認ください。<br>
+      2023年12月15日
+    </p>
+  </section>
+
+  <section>
+    <h2>当店について</h2>
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="コーヒー">
+      <p>
+        「喫茶〇〇」は、都会の喧騒を忘れさせる、懐かしく温かい空間を提供しています。<br>
+        厳選された豆で丁寧にハンドドリップした珈琲と、手作りのスイーツをお楽しみください。
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>メニュー</h2>
+    <div class="menu">
+
+      <div>
+        <h3>飲み物</h3>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+          <span>ブレンドコーヒー</span>
+          <span class="price">450円</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd">
+          <span>カフェラテ</span>
+          <span class="price">520円</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1513639725746-c5d3e861f32a">
+          <span>抹茶ラテ</span>
+          <span class="price">580円</span>
+        </div>
+      </div>
+
+      <div>
+        <h3>お食事・デザート</h3>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe">
+          <span>厚切りトーストセット</span>
+          <span class="price">680円</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0">
+          <span>ナポリタン</span>
+          <span class="price">850円</span>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://images.unsplash.com/photo-1505253216365-71c6b9a7d2d8">
+          <span>チーズケーキ</span>
+          <span class="price">600円</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>アクセス</h2>
+    <div class="access">
+      <p>
+        住所：東京都〇〇区〇〇1-2-3<br>
+        営業時間：10:00〜18:00（火曜定休）<br>
+        電話番号：03-XXXX-XXXX
+      </p>
+      <img src="https://images.unsplash.com/photo-1508921912186-1d1a45ebb3c1" alt="地図イメージ">
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © 2023 SUNABA珈琲 All rights reserved.
+</footer>
+
+</body>
+</html>
